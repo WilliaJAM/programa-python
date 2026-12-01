@@ -20,10 +20,9 @@ compromiso de cada sesión.
 
 ### Requisitos de desarrollo
 
-- Datos
+- Datos iniciales:
   Crear una matriz con al menos 5 sesiones.
 - Módulos:
-  iniciales:
   Implementar una función que calcule la clasificación de
   compromiso de una sesión a partir de su duración y número de
   clics.
