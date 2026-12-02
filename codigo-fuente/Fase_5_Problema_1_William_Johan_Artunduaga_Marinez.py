@@ -1,4 +1,4 @@
-CUSTOMER_SESSIONS = [
+USER_SESSIONS = [
     ("001", 120, 3),
     ("002", 50, 1),
     ("003", 200, 9),
@@ -41,4 +41,4 @@ def generate_a_report(list_filtered: list):
         print("|--------------------------------------------------|")
 
 
-generate_a_report(commitment_level(CUSTOMER_SESSIONS))
+generate_a_report(commitment_level(USER_SESSIONS))
